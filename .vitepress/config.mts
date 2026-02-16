@@ -113,7 +113,7 @@ export default defineConfig({
         ],
 
         editLink: {
-            pattern: 'https://github.com/frolaxhq/laravel-payments/edit/main/docs/:path',
+            pattern: 'https://github.com/bishwajitcadhikary/laravel-payments-docs/edit/main/:path',
             text: 'Edit this page on GitHub',
         },
 
